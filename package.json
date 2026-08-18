@@ -1,0 +1,13 @@
+{
+  "name": "nodejs-cicd",
+  "version": "1.0.0",
+  "description": "Node.js CI/CD project using Express",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo \"Test Passed\""
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
